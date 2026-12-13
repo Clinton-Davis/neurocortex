@@ -9,7 +9,7 @@ NeuroCortex works where artificial intelligence, software engineering and human 
 - [Home](https://neurocortex.net/): what NeuroCortex does: cognitive systems, software engineering (apps and websites), human development
 - [About](https://neurocortex.net/about): mission, values and founder
 - [Projects](https://neurocortex.net/projects): products and client work
-- [Contact](https://neurocortex.net/contact): contact form for enquiries and collaboration
+- [Contact](https://neurocortex.net/contact): contact form for enquiries and collaboration, or email clinton@neurocortex.net
 
 ## Projects
 

@@ -159,8 +159,8 @@
 				<div class="mt-8 space-y-3 text-sm text-slate-300">
 					<p>
 						<span class="font-medium text-slate-100">Email:</span>
-						<a class="text-sky-300 hover:text-sky-200" href="mailto:transform@clintondavis.com"
-							>transform@clintondavis.com</a
+						<a class="text-sky-300 hover:text-sky-200" href="mailto:clinton@neurocortex.net"
+							>clinton@neurocortex.net</a
 						>
 					</p>
 					<p><span class="font-medium text-slate-100">Location:</span> Ireland</p>
@@ -178,8 +178,8 @@
 						class="mb-6 rounded-xl border border-amber-500/40 bg-amber-950/40 px-4 py-3 text-sm text-amber-100"
 					>
 						JavaScript is required to send this form. Email us at
-						<a class="text-sky-300 underline" href="mailto:transform@clintondavis.com"
-							>transform@clintondavis.com</a
+						<a class="text-sky-300 underline" href="mailto:clinton@neurocortex.net"
+							>clinton@neurocortex.net</a
 						>.
 					</div>
 				</noscript>

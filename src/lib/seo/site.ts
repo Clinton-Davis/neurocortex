@@ -25,6 +25,13 @@ export const organizationJsonLd = {
 			logo: `${SITE_URL}/icon-512.png`,
 			image: OG_IMAGE,
 			description: DEFAULT_DESCRIPTION,
+			email: 'clinton@neurocortex.net',
+			contactPoint: {
+				'@type': 'ContactPoint',
+				email: 'clinton@neurocortex.net',
+				contactType: 'customer support',
+				url: `${SITE_URL}/contact`
+			},
 			address: { '@type': 'PostalAddress', addressCountry: 'IE' },
 			founder: { '@type': 'Person', name: 'Clinton Davis', url: 'https://www.clintondavis.com' },
 			knowsAbout: [

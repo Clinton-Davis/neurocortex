@@ -5,6 +5,7 @@ Owner: Clint Davis. This file is the shared project memory: keep it current when
 
 ## Brand rules
 
+- The journaling app is **WiseWithin**. "DeepJournal" is its old name: don't use it.
 - Keep **NeuroCortex** (the company) separate from **Clinton Davis coaching** (clintondavis.com). Coaching is linked out to, not sold here.
 - Tone: clean, professional, calm. Dark theme (slate-950 background, sky accents).
 
@@ -56,6 +57,7 @@ WiseWithin (wisewithin.app), Clinton Davis Coaching (clintondavis.com), NeoMascu
 
 ## Contact form
 
+- Public contact email: **clinton@neurocortex.net** (contact page, structured data, llms.txt).
 - Env vars (Netlify UI, or `.env` locally — never commit): `NEUROCORTEX_CONTACT_API_URL`, `NEUROCORTEX_CONTACT_API_SECRET` (sent as `X-Contact-Key`), `NEUROCORTEX_CONTACT_ORIGIN`, `NEUROCORTEX_CONTACT_DEBUG`.
 - Read via `$env/static/private`, so they are baked in at **build** time: changing them in Netlify needs a redeploy.
 - Validation: name 4–99 chars, valid email ≤254, message 40–10,000 chars.
@@ -76,11 +78,9 @@ npm run format   # prettier
 ## Known loose ends
 
 - Footer social links are commented out (they pointed to generic homepages).
-- Contact page shows the coaching email (transform@clintondavis.com); a neurocortex.net address would keep the brands separate.
 - Footer has commented-out Blog / Press / Accessibility links.
 - `.netlify/` build output is committed to git; it probably shouldn't be.
 - `README.md` is still the default create-svelte boilerplate.
-- About page talks about "DeepJournal"; the Projects page calls the app WiseWithin. Check which name is current.
 - Not yet done for SEO: submit the sitemap in Google Search Console and Bing Webmaster Tools; no real social profiles to list as `sameAs`.
 
 ## Pending work
@@ -93,5 +93,6 @@ Add a dated line when something notable changes.
 
 - 2026-12-13 — Created this file.
 - 2026-12-13 — Added the Stillora card to /projects (new `amber` colour key).
+- 2026-12-13 — DeepJournal renamed to WiseWithin on About; contact email now clinton@neurocortex.net.
 - 2026-12-13 — Full audit: icon font replaced by inline SVG, accessibility and contact form fixes, security headers, dependency updates; home Software Engineering card now covers apps and websites.
 - 2026-12-13 — SEO pass: Seo component, sitemap, robots.txt, llms.txt, JSON-LD, icons, share image, prerendering, lighter logos.

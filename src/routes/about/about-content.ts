@@ -61,7 +61,7 @@ export const aboutContent = {
 		humanBridge: [
 			'But technology alone is not enough.',
 			'Real progress happens when technological capability and human awareness evolve together.',
-			'Through the work of founder Clinton Davis, NeuroCortex also explores how systems can support personal insight, reflection, and transformation. This perspective influences projects like DeepJournal, an AI reflection platform designed to help individuals understand their thinking patterns and grow through structured reflection.'
+			'Through the work of founder Clinton Davis, NeuroCortex also explores how systems can support personal insight, reflection, and transformation. This perspective shapes projects like WiseWithin, an AI-powered journaling and self-reflection app that helps people understand their thinking patterns and grow through structured reflection.'
 		],
 		futureStatements: [
 			'The future of artificial intelligence is not simply automation.',

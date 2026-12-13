@@ -16,7 +16,7 @@
 			<div class="relative grid gap-8 lg:grid-cols-[1.08fr_0.92fr] lg:items-center">
 				<div>
 					<p class="about-kicker">Featured Project</p>
-					<h2 class="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-4xl">DeepJournal</h2>
+					<h2 class="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-4xl">WiseWithin</h2>
 					<p class="mt-5 max-w-2xl text-base leading-8 text-slate-300">
 						{values.humanBridge[2]}
 					</p>
