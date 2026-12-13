@@ -7,7 +7,23 @@
 </svelte:head>
 
 <script lang="ts">
-	const projects = [
+	type Project = {
+		cat: string;
+		badge: string;
+		icon: string;
+		color: string;
+		logo: string;
+		title: string;
+		tagline: string;
+		roleLabel: string;
+		roleText: string;
+		link: string;
+		/** Optional QR code image (in /static) that opens the project on a phone. */
+		qr?: string;
+		qrLabel?: string;
+	};
+
+	const projects: Project[] = [
 		{
 			cat: 'product',
 			badge: 'AI Product',
@@ -62,7 +78,9 @@
 			roleLabel: 'NeuroCortex Built',
 			roleText:
 				'Android app with a gentle wake-up alarm, custom meditation sessions, voice recorder for affirmations, and Do Not Disturb integration.',
-			link: 'https://stillora.neurocortex.net'
+			link: 'https://stillora.neurocortex.net',
+			qr: '/stillora-qr.svg',
+			qrLabel: 'Scan to get the app'
 		}
 	];
 
@@ -106,7 +124,7 @@
 		class="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(circle_at_20%_18%,rgba(56,189,248,0.17),transparent_34%),radial-gradient(circle_at_78%_24%,rgba(99,102,241,0.17),transparent_30%),radial-gradient(circle_at_50%_78%,rgba(14,116,144,0.15),transparent_44%)]"
 	></div>
 
-	<div class="page-shell py-24 sm:py-28">
+	<div class="mx-auto w-full max-w-5xl px-6 py-24 sm:px-8 sm:py-28 xl:w-[90%] xl:max-w-none">
 		<!-- Page header -->
 		<div class="mx-auto max-w-3xl text-center">
 			<p class="text-xs font-semibold uppercase tracking-[0.3em] text-cyan-300">Our Work</p>
@@ -118,14 +136,14 @@
 		</div>
 
 		<!-- Project cards -->
-		<div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+		<div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
 			{#each projects as project (project.title)}
 				<div
 					class="flex flex-col rounded-3xl border bg-white/3 p-8 shadow-2xl shadow-slate-950/30 backdrop-blur transition-all duration-300 hover:bg-white/5 {cardBorderStyles[project.color]}"
 				>
 					<!-- Badge -->
 					<span
-						class="inline-flex w-fit items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold tracking-wide {badgeStyles[project.color]}"
+						class="inline-flex w-fit items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold tracking-wide whitespace-nowrap {badgeStyles[project.color]}"
 					>
 						<i class="ti {project.icon}" aria-hidden="true"></i>
 						{project.badge}
@@ -154,6 +172,20 @@
 						{project.roleLabel}
 					</p>
 					<p class="mt-2 flex-1 text-sm leading-7 text-slate-400">{project.roleText}</p>
+
+					<!-- QR code (optional) -->
+					{#if project.qr}
+						<div class="mt-6 flex items-center gap-4">
+							<img
+								src={project.qr}
+								alt="QR code for {project.title}"
+								class="h-24 w-24 rounded-xl"
+								width="96"
+								height="96"
+							/>
+							<p class="text-xs leading-5 text-slate-400">{project.qrLabel}</p>
+						</div>
+					{/if}
 
 					<!-- Link -->
 					<a
