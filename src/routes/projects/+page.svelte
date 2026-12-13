@@ -108,6 +108,14 @@
 		amber: 'border-[#E3A857]/20'
 	};
 
+	const qrBorderStyles: Record<string, string> = {
+		cyan: 'border-sky-300',
+		purple: 'border-purple-300',
+		emerald: 'border-emerald-300',
+		red: 'border-[#df2f2f]',
+		amber: 'border-[#E3A857]'
+	};
+
 	const cardBorderStyles: Record<string, string> = {
 		cyan: 'border-sky-400/30 hover:border-sky-400/50',
 		purple: 'border-purple-400/30 hover:border-purple-400/50',
@@ -179,7 +187,7 @@
 							<img
 								src={project.qr}
 								alt="QR code for {project.title}"
-								class="h-24 w-24 rounded-xl"
+								class="h-24 w-24 rounded-2xl border-2 {qrBorderStyles[project.color]}"
 								width="96"
 								height="96"
 							/>
