@@ -41,7 +41,17 @@ export const organizationJsonLd = {
 				'Mobile app development',
 				'Website design and development',
 				'Cognitive technology',
-				'Human development'
+				'Human development',
+				'self-development',
+				'personal growth',
+				'mental health',
+				'wellness',
+				'wellbeing',
+				'self-improvement',
+				'self-help',
+				'self-development',
+				'self-improvement',
+				'self-help'
 			]
 		},
 		{
