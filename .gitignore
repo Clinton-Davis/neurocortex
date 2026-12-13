@@ -10,3 +10,5 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 Docs/**/*
 Docs/**/.*
+# Netlify build output (rebuilt on deploy; local builds can contain secrets)
+/.netlify
