@@ -49,6 +49,20 @@
 			roleText:
 				'Critical thinking program design and curriculum frameworks to help individuals separate fact from fiction in the digital age.',
 			link: 'https://www.neomasculinity.solutions'
+		},
+		{
+			cat: 'product',
+			badge: 'Meditation App',
+			icon: 'ti-bell',
+			color: 'amber',
+			logo: '/stillora-logo.png',
+			title: 'Stillora',
+			tagline:
+				'A calm, personal meditation app for your morning practice. Wake to a singing-bowl bell and begin in stillness.',
+			roleLabel: 'NeuroCortex Built',
+			roleText:
+				'Android app with a gentle wake-up alarm, custom meditation sessions, voice recorder for affirmations, and Do Not Disturb integration.',
+			link: 'https://stillora.neurocortex.net'
 		}
 	];
 
@@ -56,28 +70,32 @@
 		cyan: 'bg-sky-400/10 text-sky-300 border border-sky-400/20',
 		purple: 'bg-purple-400/10 text-purple-300 border border-purple-400/20',
 		emerald: 'bg-emerald-400/10 text-emerald-300 border border-emerald-400/20',
-		red: 'border text-[#df2f2f] bg-[#df2f2f]/10 border-[#df2f2f]/25'
+		red: 'border text-[#df2f2f] bg-[#df2f2f]/10 border-[#df2f2f]/25',
+		amber: 'border text-[#E3A857] bg-[#E3A857]/10 border-[#E3A857]/25'
 	};
 
 	const roleLabelStyles: Record<string, string> = {
 		cyan: 'text-sky-300',
 		purple: 'text-purple-300',
 		emerald: 'text-emerald-300',
-		red: 'text-[#df2f2f]'
+		red: 'text-[#df2f2f]',
+		amber: 'text-[#E3A857]'
 	};
 
 	const dividerStyles: Record<string, string> = {
 		cyan: 'border-sky-400/15',
 		purple: 'border-purple-400/15',
 		emerald: 'border-emerald-400/15',
-		red: 'border-[#df2f2f]/20'
+		red: 'border-[#df2f2f]/20',
+		amber: 'border-[#E3A857]/20'
 	};
 
 	const cardBorderStyles: Record<string, string> = {
 		cyan: 'border-sky-400/30 hover:border-sky-400/50',
 		purple: 'border-purple-400/30 hover:border-purple-400/50',
 		emerald: 'border-emerald-400/30 hover:border-emerald-400/50',
-		red: 'border-[#df2f2f]/30 hover:border-[#df2f2f]/50'
+		red: 'border-[#df2f2f]/30 hover:border-[#df2f2f]/50',
+		amber: 'border-[#E3A857]/30 hover:border-[#E3A857]/50'
 	};
 
 </script>
@@ -149,7 +167,9 @@
 								? 'text-purple-300 hover:text-purple-200'
 								: project.color === 'red'
 									? 'text-[#df2f2f] hover:text-[#e85555]'
-									: 'text-emerald-300 hover:text-emerald-200'}"
+									: project.color === 'amber'
+										? 'text-[#E3A857] hover:text-[#f0c27f]'
+										: 'text-emerald-300 hover:text-emerald-200'}"
 					>
 						View Project
 						<i class="ti ti-arrow-up-right text-base" aria-hidden="true"></i>
