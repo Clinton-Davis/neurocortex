@@ -5,14 +5,17 @@
 
 <Seo
 	title="NeuroCortex Ltd | AI Systems, Software & Cognitive Technology"
-	description="NeuroCortex Ltd is an Irish technology company building AI systems, software and cognitive technology that help people think, learn and decide more clearly."
+	description="NeuroCortex Ltd is an Irish technology company building AI systems, apps, websites and cognitive technology that help people think, learn and decide more clearly."
 	jsonLd={organizationJsonLd}
 />
 
 <section class="relative isolate overflow-hidden">
 	<img
-		src="NCI-BackDrop.webp"
-		alt="NeuroCortex background"
+		src="/NCI-BackDrop.webp"
+		alt=""
+		width="1672"
+		height="941"
+		fetchpriority="high"
 		class="absolute inset-0 -z-30 h-full w-full object-cover"
 	/>
 
@@ -31,11 +34,16 @@
 						class="relative mx-auto h-84 w-84 object-contain md:hidden rounded-3xl"
 						src="/NCIcon-SR.webp"
 						alt="NeuroCortex logo"
+						width="2041"
+						height="2047"
 					/>
 					<img
 						class="relative hidden h-48 w-auto sm:h-56 lg:h-94 md:block rounded-3xl"
 						src="/NCI-banner.webp"
-						alt="NeuroCortex logo"
+						alt="NeuroCortex Ltd"
+						width="1010"
+						height="337"
+						fetchpriority="high"
 					/>
 				</div>
 			</div>
@@ -66,10 +74,10 @@
 				</a>
 
 				<a
-					href="/about"
+					href="/projects"
 					class="rounded-full border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold text-white backdrop-blur transition hover:bg-white/10"
 				>
-					About NeuroCortex
+					See Our Projects
 				</a>
 			</div>
 		</div>
@@ -80,6 +88,9 @@
 	<img
 		src="/NCI-BG-Sw-2.webp"
 		alt=""
+		width="1672"
+		height="941"
+		loading="lazy"
 		class="pointer-events-none absolute inset-0 -z-30 h-full w-full object-cover"
 	/>
 	<div class="pointer-events-none absolute inset-0 -z-20 bg-slate-950/85"></div>
@@ -161,16 +172,25 @@
 				<h3 class="mt-4 text-2xl font-semibold text-white">Software Engineering</h3>
 
 				<p class="mt-5 text-base leading-8 text-slate-300">
-					NeuroCortex builds modern software systems that combine thoughtful
-					architecture with emerging AI capabilities.
+					NeuroCortex designs and builds apps, websites and modern software systems
+					that combine thoughtful architecture with emerging AI capabilities.
 				</p>
 
 				<p class="mt-4 text-base leading-8 text-slate-400">
-					Our work focuses on creating reliable, well-designed applications that
-					support intelligent workflows and meaningful interaction with technology.
+					From AI-powered web apps like WiseWithin and mobile apps like Stillora to
+					brand websites and digital platforms, our work focuses on reliable,
+					well-designed products that people enjoy using.
 				</p>
 
 				<ul class="mt-5 space-y-3 text-sm leading-7 text-slate-300">
+					<li class="flex gap-3">
+						<span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-cyan-300"></span>
+						<span>Web &amp; Mobile App Development</span>
+					</li>
+					<li class="flex gap-3">
+						<span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-cyan-300"></span>
+						<span>Website Design &amp; Build</span>
+					</li>
 					<li class="flex gap-3">
 						<span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-cyan-300"></span>
 						<span>Clean System Design</span>
@@ -181,11 +201,7 @@
 					</li>
 					<li class="flex gap-3">
 						<span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-cyan-300"></span>
-						<span>Thoughtful Digital Experiences</span>
-					</li>
-					<li class="flex gap-3">
-						<span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-cyan-300"></span>
-						<span>Human-Centred System Delivery</span>
+						<span>Human-Centred Digital Experiences</span>
 					</li>
 				</ul>
 			</div>

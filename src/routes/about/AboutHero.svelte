@@ -12,10 +12,10 @@
 				<h1 class="mt-6 max-w-3xl text-5xl font-bold tracking-tight text-white sm:text-6xl lg:text-7xl">
 					{hero.headline}
 				</h1>
-				<h2 class="mt-6 max-w-3xl text-2xl font-bold tracking-tight text-white sm:text-6xl lg:text-2xl">
+				<h2 class="mt-6 max-w-3xl text-2xl font-bold tracking-tight text-white sm:text-3xl">
 					{hero.statement}
 				</h2>
-				<p class="mt-6 max-w-2xl text-xl font-semibold tracking-tight text-slate-100 sm:text-1xl">
+				<p class="mt-6 max-w-2xl text-xl font-semibold tracking-tight text-slate-100">
 					{hero.goal}
 				</p>
 				<div class="mt-8 max-w-2xl space-y-5">

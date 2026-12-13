@@ -90,17 +90,14 @@
 		</div>
 		-->
 		
-		<div class="mt-8 border-t border-gray-900/10 pt-8 dark:border-white/10">
+		<div class="mt-8 border-t border-white/10 pt-8">
 			<div
 				class="flex flex-col items-center justify-center gap-4 md:flex-row-reverse md:items-center md:gap-3"
 			>
 				<p
-					class="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center text-sm text-gray-200 dark:text-gray-400"
+					class="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center text-sm text-slate-400"
 				>
-					<span>{currentYear}</span>
-					<span>Neurocortex Ltd</span>
-					<span>&copy;</span>
-					<span>| All Rights Reserved.</span>
+					&copy; {currentYear} NeuroCortex Ltd. All rights reserved.
 				</p>
 				<!-- <img
 					class="cd_icon icons spinning h-10 w-auto shrink-0"
@@ -112,24 +109,3 @@
 	</div>
 </footer>
 
-<style>
-	.spinning {
-		animation: spin 20s linear infinite;
-	}
-
-	@keyframes spin {
-		from {
-			transform: rotate(0deg);
-		}
-
-		to {
-			transform: rotate(360deg);
-		}
-	}
-
-	@media (prefers-reduced-motion: reduce) {
-		.spinning {
-			animation: none;
-		}
-	}
-</style>

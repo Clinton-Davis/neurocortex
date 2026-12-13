@@ -44,6 +44,8 @@
 		fieldErrors = errors;
 		if (Object.keys(errors).length > 0) {
 			formError = 'Please fix the errors below.';
+			const first = ['name', 'email', 'message'].find((k) => errors[k]);
+			if (first) document.getElementById(first)?.focus();
 			return false;
 		}
 		return true;
@@ -147,10 +149,10 @@
 			<div>
 				<p class="text-xs font-semibold uppercase tracking-[0.14em] text-sky-300">Contact</p>
 				<h1 class="mt-4 text-4xl font-semibold tracking-tight text-white sm:text-5xl">
-					Let's build something useful
+					Let’s build something useful
 				</h1>
 				<p class="mt-5 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">
-					Share your idea, challenge, or project scope. We will get back to you within 1-2 business
+					Share your idea, challenge, or project scope. We will get back to you within 1–2 business
 					days.
 				</p>
 
@@ -212,13 +214,15 @@
 						: 'border-slate-700 bg-slate-950/60 focus:border-sky-400'}"
 					id="name"
 					name="name"
+					aria-invalid={fieldErrors.name ? 'true' : undefined}
+					aria-describedby={fieldErrors.name ? 'name-error' : undefined}
 					type="text"
-					placeholder="Your name"
+					placeholder="Your name…"
 					autocomplete="name"
 					bind:value={name}
 				/>
 				{#if fieldErrors.name}
-					<p class="mt-1.5 text-sm text-amber-200/90">{fieldErrors.name}</p>
+					<p id="name-error" class="mt-1.5 text-sm text-amber-200/90">{fieldErrors.name}</p>
 				{/if}
 
 				<label class="mt-5 block text-sm font-medium text-slate-200" for="email">Email</label>
@@ -228,14 +232,17 @@
 						: 'border-slate-700 bg-slate-950/60 focus:border-sky-400'}"
 					id="email"
 					name="email"
+					aria-invalid={fieldErrors.email ? 'true' : undefined}
+					aria-describedby={fieldErrors.email ? 'email-error' : undefined}
 					type="email"
+					spellcheck="false"
 					placeholder="you@company.com"
 					autocomplete="email"
 					inputmode="email"
 					bind:value={email}
 				/>
 				{#if fieldErrors.email}
-					<p class="mt-1.5 text-sm text-amber-200/90">{fieldErrors.email}</p>
+					<p id="email-error" class="mt-1.5 text-sm text-amber-200/90">{fieldErrors.email}</p>
 				{/if}
 
 				<label class="mt-5 block text-sm font-medium text-slate-200" for="message">Message</label>
@@ -245,7 +252,9 @@
 						: 'border-slate-700 bg-slate-950/60 focus:border-sky-400'}"
 					id="message"
 					name="message"
-					placeholder="Tell us about your project..."
+					aria-invalid={fieldErrors.message ? 'true' : undefined}
+					aria-describedby={fieldErrors.message ? 'message-error' : undefined}
+					placeholder="Tell us about your project…"
 					autocomplete="off"
 					required
 					minlength={MESSAGE_MIN}
@@ -253,11 +262,11 @@
 					bind:value={message}
 				></textarea>
 				{#if fieldErrors.message}
-					<p class="mt-1.5 text-sm text-amber-200/90">{fieldErrors.message}</p>
+					<p id="message-error" class="mt-1.5 text-sm text-amber-200/90">{fieldErrors.message}</p>
 				{/if}
 
 				<button
-					class="mt-6 inline-flex w-full items-center justify-center rounded-xl bg-sky-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-500/50 disabled:cursor-not-allowed disabled:opacity-60"
+					class="mt-6 inline-flex w-full items-center justify-center rounded-xl bg-sky-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-sky-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 disabled:cursor-not-allowed disabled:opacity-60"
 					type="submit"
 					disabled={submitting}
 				>
@@ -277,7 +286,7 @@
 	<p class="mt-3 text-base leading-relaxed text-slate-200">{successMessage}</p>
 	<button
 		type="button"
-		class="mt-6 w-full rounded-xl bg-sky-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-500/50"
+		class="mt-6 w-full rounded-xl bg-sky-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-sky-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
 		onclick={closeSuccessDialog}
 	>
 		Close

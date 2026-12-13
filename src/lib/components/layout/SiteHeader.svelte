@@ -1,6 +1,17 @@
 <script>
-	let mobileMenuOpen = false;
+	import { afterNavigate } from '$app/navigation';
+
+	let mobileMenuOpen = $state(false);
+
+	// Close the mobile menu after following one of its links.
+	afterNavigate(() => (mobileMenuOpen = false));
 </script>
+
+<svelte:window
+	onkeydown={(event) => {
+		if (event.key === 'Escape') mobileMenuOpen = false;
+	}}
+/>
 
 <div class="bg-slate-950 border-b border-slate-800">
 	<header>
@@ -11,12 +22,14 @@
 			<div class="flex lg:hidden">
 				<a href="/" class="-m-1.5 p-1.5">
 					<span class="sr-only">NeuroCortex Ltd</span>
-					<img src="/nci-logo-header.png" alt="NeuroCortex Ltd logo" class="h-8 w-auto" />
+					<img src="/nci-logo-header.png" alt="" width="102" height="96" class="h-8 w-auto" />
 				</a>
 			</div>
 			<div class="flex lg:hidden">
 				<button
 					type="button"
+					aria-expanded={mobileMenuOpen}
+					aria-controls="mobile-menu"
 					class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-slate-200"
 					onclick={() => (mobileMenuOpen = true)}
 				>
@@ -40,7 +53,7 @@
 			<div class="hidden lg:absolute lg:left-1/2 lg:flex lg:-translate-x-1/2 lg:items-center lg:gap-x-10">
 				<a href="/" class="-m-1.5 p-1.5">
 					<span class="sr-only">NeuroCortex Ltd</span>
-					<img src="/nci-logo-header.png" alt="" class="h-8 w-auto" />
+					<img src="/nci-logo-header.png" alt="" width="102" height="96" class="h-8 w-auto" />
 				</a>
 				<a href="/about" class="text-sm/6 font-semibold text-slate-200 hover:text-white">About</a>
 				<a href="/projects" class="text-sm/6 font-semibold text-slate-200 hover:text-white">Projects</a>
@@ -51,21 +64,20 @@
 			<div class="lg:hidden">
 				<div
 					class="fixed inset-0 z-40 bg-black/20"
-					role="button"
-					tabindex="0"
-					aria-label="Close menu backdrop"
+					aria-hidden="true"
 					onclick={() => (mobileMenuOpen = false)}
-					onkeydown={(event) => {
-						if (event.key === 'Enter' || event.key === ' ') mobileMenuOpen = false;
-					}}
 				></div>
 				<div
+					id="mobile-menu"
+					role="dialog"
+					aria-modal="true"
+					aria-label="Main menu"
 					class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-slate-950 p-6 sm:max-w-sm sm:ring-1 sm:ring-slate-700"
 				>
 					<div class="flex items-center justify-between">
 						<a href="/" class="-m-1.5 p-1.5">
 							<span class="sr-only">NeuroCortex Ltd</span>
-							<img src="/nci-logo-header.png" alt="" class="h-8 w-auto" />
+							<img src="/nci-logo-header.png" alt="" width="102" height="96" class="h-8 w-auto" />
 						</a>
 						<button
 							type="button"

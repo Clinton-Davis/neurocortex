@@ -1,12 +1,12 @@
 # NeuroCortex Ltd
 
-> NeuroCortex Ltd is an Irish technology company building AI systems, software and cognitive technology that help people think, learn and decide more clearly. Founded by Clinton Davis.
+> NeuroCortex Ltd is an Irish technology company building AI systems, apps, websites and cognitive technology that help people think, learn and decide more clearly. Founded by Clinton Davis.
 
-NeuroCortex works where artificial intelligence, software engineering and human development meet. It builds its own products and does client work.
+NeuroCortex works where artificial intelligence, software engineering and human development meet. It designs and builds web and mobile apps, websites and AI-powered software, both its own products and for clients.
 
 ## Pages
 
-- [Home](https://neurocortex.net/): what NeuroCortex does: cognitive systems, software engineering, human development
+- [Home](https://neurocortex.net/): what NeuroCortex does: cognitive systems, software engineering (apps and websites), human development
 - [About](https://neurocortex.net/about): mission, values and founder
 - [Projects](https://neurocortex.net/projects): products and client work
 - [Contact](https://neurocortex.net/contact): contact form for enquiries and collaboration

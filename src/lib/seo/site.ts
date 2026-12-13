@@ -2,7 +2,7 @@
 export const SITE_URL = 'https://neurocortex.net';
 export const SITE_NAME = 'NeuroCortex Ltd';
 export const DEFAULT_DESCRIPTION =
-	'NeuroCortex Ltd is an Irish technology company building AI systems, software and cognitive technology that help people think, learn and decide more clearly.';
+	'NeuroCortex Ltd is an Irish technology company building AI systems, apps, websites and cognitive technology that help people think, learn and decide more clearly.';
 export const OG_IMAGE = `${SITE_URL}/og-image.jpg`;
 
 /** Public pages, for the sitemap. Add new routes here. */
@@ -30,6 +30,9 @@ export const organizationJsonLd = {
 			knowsAbout: [
 				'Artificial intelligence',
 				'Software engineering',
+				'Web application development',
+				'Mobile app development',
+				'Website design and development',
 				'Cognitive technology',
 				'Human development'
 			]

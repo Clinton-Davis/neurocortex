@@ -1,5 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/seo/Seo.svelte';
+	import Icon from '$lib/components/Icon.svelte';
 	import { SITE_URL } from '$lib/seo/site';
 
 	type Project = {
@@ -22,7 +23,7 @@
 		{
 			cat: 'product',
 			badge: 'AI Product',
-			icon: 'ti-cpu',
+			icon: 'cpu',
 			color: 'emerald',
 			logo: '/WiseWithinLogo.webp',
 			title: 'WiseWithin',
@@ -36,7 +37,7 @@
 		{
 			cat: 'coaching',
 			badge: 'Human Transformation',
-			icon: 'ti-flame',
+			icon: 'flame',
 			color: 'purple',
 			logo: '/NewPhoenixLogoTrans 2.png',
 			title: 'Clinton Davis Coaching',
@@ -50,7 +51,7 @@
 		{
 			cat: 'client',
 			badge: 'Client Work',
-			icon: 'ti-brain',
+			icon: 'brain',
 			color: 'red',
 			logo: '/neomasculinity-logo.png',
 			title: 'NeoMasculinity Solutions',
@@ -64,7 +65,7 @@
 		{
 			cat: 'product',
 			badge: 'Meditation App',
-			icon: 'ti-bell',
+			icon: 'bell',
 			color: 'amber',
 			logo: '/stillora-logo.png',
 			title: 'Stillora',
@@ -162,8 +163,8 @@
 			<p class="text-xs font-semibold uppercase tracking-[0.3em] text-cyan-300">Our Work</p>
 			<h1 class="mt-4 text-4xl font-semibold tracking-tight text-white sm:text-6xl">Projects</h1>
 			<p class="mx-auto mt-6 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
-				Applied work at the intersection of AI engineering, cognitive technology, and human
-				transformation.
+				Apps, websites and AI products built by NeuroCortex, at the intersection of AI engineering,
+				cognitive technology and human transformation.
 			</p>
 		</div>
 
@@ -171,13 +172,13 @@
 		<div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
 			{#each projects as project (project.title)}
 				<div
-					class="flex flex-col rounded-3xl border bg-white/3 p-8 shadow-2xl shadow-slate-950/30 backdrop-blur transition-all duration-300 hover:bg-white/5 {cardBorderStyles[project.color]}"
+					class="flex flex-col rounded-3xl border bg-white/3 p-8 shadow-2xl shadow-slate-950/30 backdrop-blur transition-colors duration-300 hover:bg-white/5 {cardBorderStyles[project.color]}"
 				>
 					<!-- Badge -->
 					<span
 						class="inline-flex w-fit items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold tracking-wide whitespace-nowrap {badgeStyles[project.color]}"
 					>
-						<i class="ti {project.icon}" aria-hidden="true"></i>
+						<Icon name={project.icon} class="size-3.5" />
 						{project.badge}
 					</span>
 
@@ -186,12 +187,15 @@
 						<img
 							src={project.logo}
 							alt="{project.title} logo"
+							width="240"
+							height="96"
+							loading="lazy"
 							class="h-full w-auto max-w-60 object-contain"
 						/>
 					</div>
 
 					<!-- Title -->
-					<p class="mt-5 text-xl font-semibold text-white">{project.title}</p>
+					<h2 class="mt-5 text-xl font-semibold text-white">{project.title}</h2>
 
 					<!-- Tagline -->
 					<p class="mt-3 text-sm leading-7 text-slate-300">{project.tagline}</p>
@@ -235,8 +239,8 @@
 										? 'text-[#E3A857] hover:text-[#f0c27f]'
 										: 'text-emerald-300 hover:text-emerald-200'}"
 					>
-						View Project
-						<i class="ti ti-arrow-up-right text-base" aria-hidden="true"></i>
+						Visit {project.title}<span class="sr-only"> (opens in a new tab)</span>
+						<Icon name="arrow-up-right" class="size-4" />
 					</a>
 				</div>
 			{/each}
