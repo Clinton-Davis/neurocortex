@@ -1,10 +1,13 @@
-<svelte:head>
-	<title>NeuroCortex Ltd</title>
-	<meta
-		name="description"
-		content="NeuroCortex builds intelligent systems at the intersection of AI, cognitive technology, and human intelligence."
-	/>
-</svelte:head>
+<script lang="ts">
+	import Seo from '$lib/seo/Seo.svelte';
+	import { organizationJsonLd } from '$lib/seo/site';
+</script>
+
+<Seo
+	title="NeuroCortex Ltd | AI Systems, Software & Cognitive Technology"
+	description="NeuroCortex Ltd is an Irish technology company building AI systems, software and cognitive technology that help people think, learn and decide more clearly."
+	jsonLd={organizationJsonLd}
+/>
 
 <section class="relative isolate overflow-hidden">
 	<img

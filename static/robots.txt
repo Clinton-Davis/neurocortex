@@ -1,0 +1,6 @@
+# NeuroCortex Ltd — all crawlers, including AI assistants, are welcome.
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://neurocortex.net/sitemap.xml

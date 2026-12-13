@@ -104,7 +104,7 @@
 				</p>
 				<!-- <img
 					class="cd_icon icons spinning h-10 w-auto shrink-0"
-					src="/nci_trans-light.png"
+					src="/nci-logo-header.png"
 					alt="NeuroCortex logo"
 				/> -->
 			</div>

@@ -39,7 +39,9 @@
 					></div>
 					<div class="absolute inset-0 flex items-center justify-center p-10 sm:p-12">
 						<img
-							src="/NeuroCortextLogoRoundedFavicon.svg"
+							src="/nci-icon-512.webp"
+							width="512"
+							height="512"
 							alt="NeuroCortex logo"
 							class="h-full w-full max-h-[21rem] max-w-[21rem] object-contain opacity-95 drop-shadow-[0_0_40px_rgba(56,189,248,0.28)]"
 							loading="lazy"

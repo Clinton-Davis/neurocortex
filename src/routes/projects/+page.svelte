@@ -1,12 +1,7 @@
-<svelte:head>
-	<title>Projects | NeuroCortex Ltd</title>
-	<meta
-		name="description"
-		content="Applied work at the intersection of AI engineering, cognitive technology, and human transformation."
-	/>
-</svelte:head>
-
 <script lang="ts">
+	import Seo from '$lib/seo/Seo.svelte';
+	import { SITE_URL } from '$lib/seo/site';
+
 	type Project = {
 		cat: string;
 		badge: string;
@@ -46,7 +41,7 @@
 			logo: '/NewPhoenixLogoTrans 2.png',
 			title: 'Clinton Davis Coaching',
 			tagline:
-				'Personal transformation programs helping poeple move from survival to freedom, in mind, body, and life.',
+				'Personal transformation programs helping people move from survival to freedom, in mind, body, and life.',
 			roleLabel: 'NeuroCortex Built',
 			roleText:
 				'Brand platform, program architecture, and digital presence for the Phoenix coaching programs, Ashes to Infinite and Awaken to Freedom.',
@@ -83,6 +78,29 @@
 			qrLabel: 'Scan to get the app'
 		}
 	];
+
+	const projectsJsonLd = {
+		'@context': 'https://schema.org',
+		'@type': 'CollectionPage',
+		name: 'NeuroCortex Ltd projects',
+		url: `${SITE_URL}/projects`,
+		isPartOf: { '@id': `${SITE_URL}/#website` },
+		mainEntity: {
+			'@type': 'ItemList',
+			itemListElement: projects.map((p, i) => ({
+				'@type': 'ListItem',
+				position: i + 1,
+				item: {
+					'@type': 'CreativeWork',
+					name: p.title,
+					description: p.tagline,
+					url: p.link,
+					image: SITE_URL + encodeURI(p.logo),
+					creator: { '@id': `${SITE_URL}/#organization` }
+				}
+			}))
+		}
+	};
 
 	const badgeStyles: Record<string, string> = {
 		cyan: 'bg-sky-400/10 text-sky-300 border border-sky-400/20',
@@ -125,6 +143,12 @@
 	};
 
 </script>
+
+<Seo
+	title="Projects | NeuroCortex Ltd: WiseWithin, Stillora and More"
+	description="Projects built by NeuroCortex Ltd: WiseWithin AI journaling app, Stillora meditation app, Clinton Davis Coaching and NeoMasculinity Solutions."
+	jsonLd={projectsJsonLd}
+/>
 
 <section class="relative isolate overflow-hidden">
 	<div

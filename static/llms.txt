@@ -1,0 +1,19 @@
+# NeuroCortex Ltd
+
+> NeuroCortex Ltd is an Irish technology company building AI systems, software and cognitive technology that help people think, learn and decide more clearly. Founded by Clinton Davis.
+
+NeuroCortex works where artificial intelligence, software engineering and human development meet. It builds its own products and does client work.
+
+## Pages
+
+- [Home](https://neurocortex.net/): what NeuroCortex does: cognitive systems, software engineering, human development
+- [About](https://neurocortex.net/about): mission, values and founder
+- [Projects](https://neurocortex.net/projects): products and client work
+- [Contact](https://neurocortex.net/contact): contact form for enquiries and collaboration
+
+## Projects
+
+- [WiseWithin](https://wisewithin.app): AI-powered journaling and self-reflection app (built by NeuroCortex)
+- [Stillora](https://stillora.neurocortex.net): Android meditation app with a gentle singing-bowl wake-up alarm (built by NeuroCortex)
+- [Clinton Davis Coaching](https://www.clintondavis.com): personal transformation coaching; brand platform and digital presence built by NeuroCortex
+- [NeoMasculinity Solutions](https://www.neomasculinity.solutions): critical thinking and leadership initiative (NeuroCortex contributed program design)

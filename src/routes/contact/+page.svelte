@@ -1,4 +1,5 @@
 <script>
+	import Seo from '$lib/seo/Seo.svelte';
 	const MESSAGE_MIN = 40;
 	const MESSAGE_MAX = 10_000;
 	const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -130,13 +131,10 @@
 	}
 </script>
 
-<svelte:head>
-	<title>Contact | NeuroCortex Ltd</title>
-	<meta
-		name="description"
-		content="Get in touch with NeuroCortex Ltd for AI systems, software development, and collaboration."
-	/>
-</svelte:head>
+<Seo
+	title="Contact NeuroCortex Ltd | AI & Software Development"
+	description="Get in touch with NeuroCortex Ltd about AI systems, software development, cognitive technology projects and collaboration."
+/>
 
 <section class="relative isolate overflow-hidden py-20 sm:py-24">
 	<div

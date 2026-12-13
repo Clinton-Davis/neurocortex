@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/seo/Seo.svelte';
 	import AboutHero from './AboutHero.svelte';
 	import ClosingSection from './ClosingSection.svelte';
 	import FounderSection from './FounderSection.svelte';
@@ -6,13 +7,10 @@
 	import ValuesSection from './ValuesSection.svelte';
 </script>
 
-<svelte:head>
-	<title>About NeuroCortex | AI, Software, Human Intelligence</title>
-	<meta
-		name="description"
-		content="Learn about NeuroCortex Ltd, our mission, values, and approach to building technology that helps humans think better."
-	/>
-</svelte:head>
+<Seo
+	title="About NeuroCortex Ltd | AI, Software & Human Intelligence"
+	description="Learn about NeuroCortex Ltd, an Irish technology company, its founder Clinton Davis, and its mission to build technology that helps humans think better."
+/>
 
 <div class="relative isolate overflow-hidden bg-slate-950">
 	<div
