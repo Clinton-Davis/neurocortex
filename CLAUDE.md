@@ -54,7 +54,7 @@ WiseWithin (wisewithin.app), Clinton Davis Coaching (clintondavis.com), NeoMascu
 - Security headers are set in `netlify.toml` (`[[headers]]`). No Content-Security-Policy yet.
 - Layout has a skip link to `<main id="main">`. Mobile menu closes on navigation and Escape.
 - Contact endpoint limits (`src/routes/api/contact/+server.ts`): 64 KB body cap, best-effort 5 requests / 10 min per IP per warm function, honeypot `company` dropped without calling upstream, control characters rejected in names, visitor IP forwarded as `X-Client-IP`.
-- The Django contact API lives in `~/clint` (`home/api_views.py`). It mails only the owner (submitter goes in reply-to) and rate-limits per email and per IP, but its IP limit sees Netlify's IP until it is changed to read `X-Client-IP` from authenticated requests.
+- The Django contact API lives in `~/clint` (`home/api_views.py`). It mails only the owner (submitter goes in reply-to) and rate-limits per email and per IP, and its 30/h IP limit keys on `X-Client-IP` when the request carries the valid secret (commit 237975c in the phoenix-site repo).
 - `.netlify/` is git-ignored: local builds inline the contact secret there. Never commit it.
 - Security audit (Cloudflare security-audit skill, installed in `~/.claude/skills/security-audit`) ran 2026-12-13; report and baseline are kept privately in `~/neuroCortex/security-audit-2026-12-13/` (not in the repo).
 - Remaining `npm audit` advisories need SvelteKit 3 (major); they cover features this site doesn't use.
@@ -96,6 +96,7 @@ Add a dated line when something notable changes.
 
 - 2026-12-13 — Created this file.
 - 2026-12-13 — Added the Stillora card to /projects (new `amber` colour key).
+- 2026-12-13 — Django contact API (~/clint) now rate-limits by visitor IP from `X-Client-IP`.
 - 2026-12-13 — Security audit: contact endpoint limits and honeypot; `.netlify/` untracked.
 - 2026-12-13 — DeepJournal renamed to WiseWithin on About; contact email now clinton@neurocortex.net.
 - 2026-12-13 — Full audit: icon font replaced by inline SVG, accessibility and contact form fixes, security headers, dependency updates; home Software Engineering card now covers apps and websites.
