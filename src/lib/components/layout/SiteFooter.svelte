@@ -102,11 +102,11 @@
 					<span>&copy;</span>
 					<span>| All Rights Reserved.</span>
 				</p>
-				<img
+				<!-- <img
 					class="cd_icon icons spinning h-10 w-auto shrink-0"
 					src="/nci_trans-light.png"
 					alt="NeuroCortex logo"
-				/>
+				/> -->
 			</div>
 		</div>
 	</div>
